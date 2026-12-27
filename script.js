@@ -1,7 +1,7 @@
 // EDIT THESE THREE LINES
-const NAME = "Your Name";
-const EMAIL = "";      // e.g. "name@gmail.com"
-const LINKEDIN = "";   // full profile URL
+const NAME = "monu";
+const EMAIL = "monurajsingh5565@gmail.com";      // e.g. "name@gmail.com"
+const LINKEDIN = "https://www.linkedin.com/in/kritesh-anjana-77413a37b/";   // full profile URL
 
 document.querySelectorAll("[data-name]").forEach(el => el.textContent = NAME);
 if (EMAIL) document.querySelectorAll("[data-mail]").forEach(a => {
